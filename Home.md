@@ -1,4 +1,4 @@
-Welcome to the Lingo wiki!
+# Welcome to the Lingo wiki!
 
 _**What Is Lingo?**_
 
