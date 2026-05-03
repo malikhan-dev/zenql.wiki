@@ -1,0 +1,21 @@
+Welcome to the Lingo wiki!
+
+_**What Is Lingo?**_
+
+Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying To Provide A Unified Set Of Extensions To Help Developers Query Their Data Stored In Slices And Arrays Of Any Kind With Ease And Comfort.
+
+
+So Far We Have Provided Following Extensions. Much More To Come Soon.
+
+
+### Predicate
+Accepts Slicecs Of Any Kind And Returns All The Items Which Their Name Field Equals To John
+
+result := Predicate(items, "Name", "John")
+
+
+### CopySlice
+
+Returns A Pointer To A Newly Copied Slice.
+dest = CopyToSlice(items)
+
