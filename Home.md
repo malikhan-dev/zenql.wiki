@@ -16,6 +16,7 @@ result := Predicate(items, "Name", "John")
 
 ### CopySlice
 
-Returns A Pointer To A Newly Copied Slice.
+Returns A Pointer To A Newly Copied Slice. With No Other Reference Attached
+
 dest = CopyToSlice(items)
 
