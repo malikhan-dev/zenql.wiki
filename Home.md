@@ -25,14 +25,24 @@ dest = CopyToSlice(items)
 
 ### Chained Syntax
 
-result := First(From(items).Where("Name", "John").Where("Flag", true))
+result,err := First(From(items).Where("Name", "John").Where("Flag", true))
 
-result2 := All(From(items).Where("Name", "John").Where("Flag", true))
+result2,err2 := All(From(items).Where("Name", "John").Where("Flag", true))
 
-result3 := AllOrDefault(From(items).Where("Flag", true))
+result3,err3 := AllOrDefault(From(items).Where("Flag", true))
 
-result4 := FirstOrDefault(From(items).Where("Name", "John").Where("Flag", 2))
+result4,err4 := FirstOrDefault(From(items).Where("Name", "John").Where("Flag", 2))
 
-result5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
+result5,err5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
 		return search.Name == "Jane" && search.Flag == true
 }))
+
+
+
+# # Result Pattern
+In Chained Operations such As This One Below
+
+
+result4,err4 := FirstOrDefault(From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2))
+
+There Will Be 3 Errors Returned. 1 - Invalid Property "Naaaameeeeeeeee". 2 - Invalid Property "FlagGGGGggg" 3 - No Data Returned While Executing FirstOrDefault.
