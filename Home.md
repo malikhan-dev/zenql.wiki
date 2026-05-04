@@ -34,6 +34,5 @@ result3 := AllOrDefault(From(items).Where("Flag", true))
 result4 := FirstOrDefault(From(items).Where("Name", "John").Where("Flag", 2))
 
 result5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
-
 		return search.Name == "Jane" && search.Flag == true
-	}))
+}))
