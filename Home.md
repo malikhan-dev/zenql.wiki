@@ -20,3 +20,12 @@ Returns A Pointer To A Newly Copied Slice. With No Other Reference Attached
 
 dest = CopyToSlice(items)
 
+
+### Chained Syntax
+
+result := First(From(items).Where("Name", "John").Where("Flag", true))
+result2 := All(From(items).Where("Name", "John").Where("Flag", true))
+result3 := AllOrDefault(From(items).Where("Flag", true))
+result4 := FirstOrDefault(From(items).Where("Name", "John").Where("Flag", 2))
+
+
