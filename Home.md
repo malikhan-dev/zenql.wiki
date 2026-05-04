@@ -45,4 +45,10 @@ In Chained Operations such As This One Below
 
 result4,err4 := FirstOrDefault(From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2))
 
-There Will Be 3 Errors Returned. 1 - Invalid Property "Naaaameeeeeeeee". 2 - Invalid Property "FlagGGGGggg" 3 - No Data Returned While Executing FirstOrDefault.
+There Will Be 3 Errors Returned.
+
+ 1 - Invalid Property "Naaaameeeeeeeee"
+
+ 2 - Invalid Property "FlagGGGGggg" 
+
+ 3 - No Data Returned While Executing FirstOrDefault.
