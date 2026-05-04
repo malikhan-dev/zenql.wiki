@@ -8,6 +8,8 @@ Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying 
 So Far We Have Provided Following Extensions. Much More To Come Soon.
 
 
+IMPORTANT : 'items' is a Slice Of any Struct
+
 ### Predicate
 Accepts Slicecs Of Any Kind And Returns All The Items Which Their Name Field Equals To John
 
