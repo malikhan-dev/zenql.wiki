@@ -43,7 +43,7 @@ result5,err5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
 In Chained Operations such As This One Below
 
 
-result4,err4 := FirstOrDefault(From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2))
+result4,err4 := First(From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2))
 
 There Will Be 3 Errors Returned.
 
