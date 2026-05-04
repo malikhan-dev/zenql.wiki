@@ -39,7 +39,7 @@ result5,err5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
 
 
 
-### Result Of Chained Syntax
+### Chained Operation Result
 In Chained Operations such As This One Below
 
 
