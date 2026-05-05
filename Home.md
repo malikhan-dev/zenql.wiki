@@ -10,20 +10,20 @@ So Far We Have Provided Following Extensions. Much More To Come Soon.
 
 IMPORTANT : 'items' is a Slice Of any Struct
 
-### Predicate
+**Predicate**
 Accepts Slicecs Of Any Kind And Returns All The Items Which Their Name Field Equals To John
 
 result := Predicate(items, "Name", "John")
 
 
-### CopySlice
+**CopySlice**
 
 Returns A Pointer To A Newly Copied Slice. With No Other Reference Attached
 
 dest = CopyToSlice(items)
 
 
-### Chained Syntax
+**Chained Syntax**
 
 result,err := From(items).Where("Name", "John").Where("Flag", true).First()
 
@@ -39,7 +39,7 @@ result5,err5 := From(items).Filter(func(search ComplexObjectToSearch) bool {
 
 
 
-### Chained Operation Result
+**Chained Operation Result**
 In Chained Operations such As This One Below
 
 
