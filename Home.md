@@ -25,17 +25,17 @@ dest = CopyToSlice(items)
 
 ### Chained Syntax
 
-result,err := First(From(items).Where("Name", "John").Where("Flag", true))
+result,err := From(items).Where("Name", "John").Where("Flag", true).First()
 
-result2,err2 := All(From(items).Where("Name", "John").Where("Flag", true))
+result2,err2 := From(items).Where("Name", "John").Where("Flag", true).All()
 
-result3,err3 := AllOrDefault(From(items).Where("Flag", true))
+result3,err3 := From(items).Where("Flag", true).AllOrDefault()
 
-result4,err4 := FirstOrDefault(From(items).Where("Name", "John").Where("Flag", 2))
+result4,err4 := From(items).Where("Name", "John").Where("Flag", 2).FirstOrDefault()
 
-result5,err5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
+result5,err5 := From(items).Filter(func(search ComplexObjectToSearch) bool {
 		return search.Name == "Jane" && search.Flag == true
-}))
+}).All()
 
 
 
@@ -43,7 +43,7 @@ result5,err5 := All(From(items).Filter(func(search ComplexObjectToSearch) bool {
 In Chained Operations such As This One Below
 
 
-result4,err4 := First(From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2))
+result4,err4 := From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2).First()
 
 There Will Be 3 Errors Returned.
 
