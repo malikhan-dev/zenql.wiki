@@ -52,3 +52,9 @@ There Will Be 3 Errors Returned.
  2 - Invalid Property "FlagGGGGggg" 
 
  3 - No Data Returned While Executing FirstOrDefault.
+
+
+
+
+
+[text](blob:https://web.bale.ai/449cffa7-104f-421f-96a0-c79bc0cbe971)
