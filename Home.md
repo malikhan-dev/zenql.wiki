@@ -1,6 +1,6 @@
 # Welcome to the Lingo wiki!
 
-_**What Is Lingo?**_
+### Quick Tour
 
 Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying To Provide A Unified Set Of Extensions To Help Developers Query Their Data Stored In Slices And Arrays Of Any Kind With Ease And Comfort.
 
