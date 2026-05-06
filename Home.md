@@ -29,21 +29,11 @@ dest = CopyToSlice(items)
 
 **Chained Syntax**
 
-result,err := From(items).Where("Name", "John").Where("Flag", true).First()
-
-result2,err2 := From(items).Where("Name", "John").Where("Flag", true).All()
-
-result3,err3 := From(items).Where("Flag", true).AllOrDefault()
-
-result4,err4 := From(items).Where("Name", "John").Where("Flag", 2).FirstOrDefault()
-
-result5,err5 := From(items).Filter(func(search ComplexObjectToSearch) bool {
-		return search.Name == "Jane" && search.Flag == true
-}).All()
-
+result,err := From(items).Where("Name", "John").Where("Flag", true).AllOrDefault().Collect()
 
 
 **Chained Operation Result**
+
 In Chained Operations such As This One Below
 
 
@@ -59,3 +49,4 @@ There Will Be 3 Errors Returned.
 
 
 
+Stay Tuned.
