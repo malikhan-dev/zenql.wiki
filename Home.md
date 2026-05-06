@@ -4,8 +4,11 @@
 
 Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying To Provide A Unified Set Of Extensions To Help Developers Query Their Data Stored In Slices And Arrays Of Any Kind With Ease And Comfort.
 
+<img width="1273" height="359" alt="Lingo5" src="https://github.com/user-attachments/assets/6b230dc5-01f7-47ad-b358-a1949f75c6b3" />
 
-So Far We Have Provided Following Extensions. Much More To Come Soon.
+<img width="1178" height="308" alt="Lingo6" src="https://github.com/user-attachments/assets/eed784b1-ecd0-4177-91a0-71108734ff15" />
+
+<img width="1357" height="480" alt="Lingo8" src="https://github.com/user-attachments/assets/9104e81c-e733-47a7-82a0-9df20282265c" />
 
 
 IMPORTANT : 'items' is a Slice Of any Struct
