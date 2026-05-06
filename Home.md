@@ -16,40 +16,4 @@ Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying 
 # Lingo Has A Rich Syntax
 <img width="1287" height="465" alt="Screenshot from 2026-05-06 21-03-58" src="https://github.com/user-attachments/assets/d6ebf9cb-6a20-4a91-bb2d-aa6e9f019e47" />
 
-
-**Predicate**
-Accepts Slicecs Of Any Kind And Returns All The Items Which Their Name Field Equals To John
-
-result := Predicate(items, "Name", "John")
-
-
-**CopySlice**
-
-Returns A Pointer To A Newly Copied Slice. With No Other Reference Attached
-
-dest = CopyToSlice(items)
-
-
-**Chained Syntax**
-
-result,err := From(items).Where("Name", "John").Where("Flag", true).AllOrDefault().Collect()
-
-
-**Chained Operation Result**
-
-In Chained Operations such As This One Below
-
-
-result4,err4 := From(items).Where("Naaaameeeeeeeee", "Mohammadreza Malikhan").Where("FlagGGGGggg", 2).First()
-
-There Will Be 3 Errors Returned.
-
- 1 - Invalid Property "Naaaameeeeeeeee"
-
- 2 - Invalid Property "FlagGGGGggg" 
-
- 3 - No Data Returned While Executing FirstOrDefault.
-
-
-
-Stay Tuned.
+Focus On The Problem You Want To Solve! Trust Lingo And Stay Tuned.
