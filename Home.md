@@ -16,7 +16,7 @@ Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying 
 
 
 
-**Focus On The Problem You Want To Solve! Trust Lingo.**
+**Focus On The Problem You Want To Solve!**
 
 _go get github.com/malikhan-dev/lingo@latest_
 
