@@ -16,4 +16,4 @@ Lingo (Linq-In-Go) Is Inspired By The Likes Of C# Linq And Java Streams, Trying 
 # Lingo Has A Rich Syntax
 <img width="1287" height="465" alt="Screenshot from 2026-05-06 21-03-58" src="https://github.com/user-attachments/assets/d6ebf9cb-6a20-4a91-bb2d-aa6e9f019e47" />
 
-### Focus On The Problem You Want To Solve! Trust Lingo And Stay Tuned._
+### Focus On The Problem You Want To Solve! Trust Lingo And Stay Tuned.
