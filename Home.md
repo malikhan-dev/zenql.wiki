@@ -74,3 +74,10 @@ Imagine We Have A Slice Of Users. Each User Has Multiple Addresses. We Want To F
 <img width="1357" height="480" alt="Lingo8" src="https://github.com/user-attachments/assets/5d24d6c4-b998-4d62-b09a-6a945d138b8c" />
 
 By Reading This Section You Might Have Some Idea What Any Function Actually Does!
+
+
+# Any()
+
+Any Function Accepts An Slice, And A Function That Returns A Boolean Depends On Specific Criteria. Any Function Itself Returns A Boolean Too.
+
+<img width="694" height="81" alt="Screenshot from 2026-05-07 12-00-16" src="https://github.com/user-attachments/assets/182516c6-dc0e-4a45-bc3d-c3d38058c4b2" />
