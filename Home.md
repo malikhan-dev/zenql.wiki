@@ -37,7 +37,7 @@ This Function Generates A Queryable[T] Type. Usually Used At The Begining Of A C
 
 
 # Where() Function
-This Function Used To Filter The Slices By A Specific Criteria. It Accepts fieldName and fieldValue as arguments. fieldName Is Of String Type. fieldValue Can Be Any Type. So Its The Users Responsibility To Pass The Correct Type. This Function Modifies The Queryable Type And Returns The Pointer For Any Further Operation.
+This Function Filters The Slices By A Specific Criteria. It Accepts fieldName and fieldValue as arguments. fieldName Is Of String Type. fieldValue Can Be Any Type. So Its The Users Responsibility To Pass The Correct Type. This Function Modifies The Queryable Type And Returns The Pointer For Any Further Operation.
 
 <img width="466" height="42" alt="Screenshot from 2026-05-07 11-21-06" src="https://github.com/user-attachments/assets/573c4717-86ba-4bbf-b7d3-78872d3fa02c" />
 
