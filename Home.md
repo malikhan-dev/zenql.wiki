@@ -44,3 +44,7 @@ This Function Filters The Slices By A Specific Criteria. It Accepts fieldName an
 **Important: The Field Value Must Be Exactly The Same Type As The Struct. For Example If Your Struct Has uinit32 Field, You Should Pass uint32(2) Not 2 **
 
 <img width="377" height="40" alt="Screenshot from 2026-05-07 11-24-48" src="https://github.com/user-attachments/assets/224ac952-4f3f-4fda-a480-099c6e2ef3d9" />
+
+
+# FirstOrDefault(), First()
+This Two Functions Returns The First Item Of The Slice In A Chained Operation, Only Difference Is First Panics When There Is No Item Collected Inside The Chain Operation, But FirstOrDefault Simply Appends An Error (No items found). The Returning Type Is Still A Pointer To A Queryable[T] Type
