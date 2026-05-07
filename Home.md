@@ -52,3 +52,18 @@ This Two Functions Returns The First Item Of The Slice In A Chained Operation, O
 
 # AllOrDefault(), All()
 This Two Functions Returns All The Items Of The Slice In A Chained Operation, Only Difference Is All() Panics When There Is No Item Collected Inside The Chain Operation, But AllOrDefault() Simply Appends An Error (No items found). The Returning Type Is Still A Pointer To A Queryable[T] Type
+
+
+
+# Collectors
+**Introducing Collectors Since Version 1.3.2**
+
+After A Chained Operation Like Where(etc).AllOrDefault(), If We Want To Have The Result And Unwrap Queryable To A Tuple Of []T, and []err... We Use Collect And CollectRange functions. Its Important To Know That After Calling Collect The Result Is Not A Pointer Anymore.CollectRange() Works Like Collect() But It Returns A Specific Number Of Items Supplied By 'cnt' argument.
+
+
+
+
+<img width="705" height="38" alt="Screenshot from 2026-05-07 11-50-30" src="https://github.com/user-attachments/assets/bcb085a7-634d-43bd-8b78-41358fd37b6e" />
+
+
+
