@@ -25,12 +25,9 @@ _go mod tidy_
 **And Stay Tuned For More.**
 
 # Queryable[T] Type
-A Generic Struct Containing A List Of Data ([]T) And A List Of Errors ([]error). This Is The Type Thats Pass Around Between Extensions Such As Where, All, AllOrDefault(). And The Collectors Unwrap This Type To A []result and []error.
+A Generic Struct Containing A List Of Data ([]T) And A List Of Errors ([]error). This Is The Type Thats Passed Between Extensions Such As Where, All, AllOrDefault(). And The Collectors Unwrap This Type To A []result and []error.
 
 
-type Queryable[T any] struct {
-	Items []T
-	err   []error
-}
 
+<img width="480" height="270" alt="Screenshot from 2026-05-07 11-06-07" src="https://github.com/user-attachments/assets/5a8c20c2-9f87-46d5-a1c6-93703da09de8" />
 
