@@ -67,3 +67,10 @@ After A Chained Operation Like Where(etc).AllOrDefault(), If We Want To Have The
 
 
 
+# A Real World Scenario Which Lingo Can Help
+
+Imagine We Have A Slice Of Users. Each User Has Multiple Addresses. We Want To Find All Users That In Their Addresses A Specific City Can Be Found. How Can Lingo Help Us?
+
+<img width="1357" height="480" alt="Lingo8" src="https://github.com/user-attachments/assets/5d24d6c4-b998-4d62-b09a-6a945d138b8c" />
+
+By Reading This Section You Might Have Some Idea What Any Function Actually Does!
