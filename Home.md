@@ -31,3 +31,6 @@ A Generic Struct Containing A List Of Data ([]T) And A List Of Errors ([]error).
 
 <img width="480" height="270" alt="Screenshot from 2026-05-07 11-06-07" src="https://github.com/user-attachments/assets/5a8c20c2-9f87-46d5-a1c6-93703da09de8" />
 
+
+# From([]T)
+This Function Generates A Queryable[T] Type. Usually Used At The Begining Of A Chained Syntax To Start The Chains. It Accepts An Slice Of []T As Input And Returns A Pointer To A Queryable[T] Type.
