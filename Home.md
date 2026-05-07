@@ -24,3 +24,4 @@ _go mod tidy_
 
 **And Stay Tuned For More.**
 
+# Queryable[T] Type
