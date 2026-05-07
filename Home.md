@@ -47,4 +47,8 @@ This Function Filters The Slices By A Specific Criteria. It Accepts fieldName an
 
 
 # FirstOrDefault(), First()
-This Two Functions Returns The First Item Of The Slice In A Chained Operation, Only Difference Is First Panics When There Is No Item Collected Inside The Chain Operation, But FirstOrDefault Simply Appends An Error (No items found). The Returning Type Is Still A Pointer To A Queryable[T] Type
+This Two Functions Returns The First Item Of The Slice In A Chained Operation, Only Difference Is First() Panics When There Is No Item Collected Inside The Chain Operation, But FirstOrDefault() Simply Appends An Error (No items found). The Returning Type Is Still A Pointer To A Queryable[T] Type
+
+
+# AllOrDefault(), All()
+This Two Functions Returns All The Items Of The Slice In A Chained Operation, Only Difference Is All() Panics When There Is No Item Collected Inside The Chain Operation, But AllOrDefault() Simply Appends An Error (No items found). The Returning Type Is Still A Pointer To A Queryable[T] Type
