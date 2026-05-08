@@ -8,7 +8,7 @@ Lingo is a data querying framework designed to work with a wide variety of struc
 
 
 ### Efficient! 
-50,000,000 Records Queried And Validated In Less Than 5 Seconds (Available In Test Files)
+Query and validate 50,000,000 records in under 5 seconds
 <img width="1178" height="308" alt="Lingo6" src="https://github.com/user-attachments/assets/eed784b1-ecd0-4177-91a0-71108734ff15" />
 
 ### Rich Syntax!
