@@ -67,7 +67,7 @@ After A Chained Operation Like Where(etc).AllOrDefault(), If We Want To Have The
 
 
 
-# A Real World Scenario Which Lingo Can Help
+# Nested Search Example
 
 Imagine We Have A Slice Of Users. Each User Has Multiple Addresses. We Want To Find All Users That In Their Addresses A Specific City Can Be Found. How Can Lingo Help Us?
 
