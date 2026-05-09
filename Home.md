@@ -63,10 +63,21 @@ After A Chained Operation Like Where(etc).AllOrDefault(), If We Want To Have The
 
 
 
+
 # Nested Search Example
 
 Imagine We Have A Slice Of Users. Each User Has Multiple Addresses. We Want To Find All Users That In Their Addresses A Specific City Can Be Found. How Can Lingo Help Us?
 	
+``` Go
+	result error := lingo.From(UserList).Filter(func(user Users) bool {
+
+		return lingo.Any(user.Addr, func(address Address) bool {
+			return address.City == "Karaj"
+		})
+
+	}).AllOrDefault().Collect()
+
+```
 
 By Reading This Section You Might Have Some Idea What Any Function Actually Does!
 
