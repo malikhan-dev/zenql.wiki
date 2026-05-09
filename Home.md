@@ -94,27 +94,6 @@ Standard Lingo operation error shape.
 - `Code int` — numeric error code
 - `Err error` — human-readable error message
 - `MetaData string` — extra operation context (e.g. `"FirstOrDefault()"`, field name, etc.)
-
----
-
-### `ErrFactory(code, metaData)`
-
-```go
-func ErrFactory(Code int, MetaData string) OpError {
-	errStr := OpErrors[Code]
-
-	return OpError{
-		Code:     Code,
-		Err:      errors.New(errStr),
-		MetaData: MetaData,
-	}
-}
-```
-
-Creates a standardized `OpError` from a known code and metadata.
-
-```go
-err := ErrFactory(2, "FieldName")
 ```
 
 ### Error Codes (OpErrors)
